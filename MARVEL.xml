@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<universo franquicia="Marvel">
+    <grupo id="g01" base="Torre Avengers">
+        <lider>Iron Man</lider>
+        <estatus>Activo</estatus>
+        <miembros>
+            <heroe poder="85" clase="Tecnología">War Machine</heroe>
+            <heroe poder="95" clase="Tecnología">Spider-Man</heroe>
+        </miembros>
+        <equipamiento coste="500">Stark-Tech</equipamiento>
+    </grupo>
+    <grupo id="g02" base="Mansión-X">
+        <lider>Profesor X</lider>
+        <estatus>Buscados</estatus>
+        <miembros>
+            <heroe poder="90" clase="Mutante">Wolverine</heroe>
+            <heroe poder="98" clase="Mutante">Jean Grey</heroe>
+        </miembros>
+        <equipamiento coste="1000">Cerebro</equipamiento>
+    </grupo>
+    <grupo id="g03" base="Nave Benatar">
+        <lider>Star-Lord</lider>
+        <estatus>Galáctico</estatus>
+        <miembros>
+            <heroe poder="88" clase="Cósmico">Rocket Raccoon</heroe>
+            <heroe poder="120" clase="Cósmico">Thor</heroe>
+        </miembros>
+        <equipamiento coste="1500">Piedra-Poder</equipamiento>
+    </grupo>
+</universo>

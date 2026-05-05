@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<liga region="Kanto">
+    <gimnasio id="g01" ciudad="Plateada">
+        <lider>Brock</lider>
+        <especialidad>Roca</especialidad>
+        <equipo>
+            <pokemon nivel="12" tipo="Roca">Geodude</pokemon>
+            <pokemon nivel="14" tipo="Roca">Onix</pokemon>
+        </equipo>
+        <medalla precio="500">Roca</medalla>
+    </gimnasio>
+    <gimnasio id="g02" ciudad="Celeste">
+        <lider>Misty</lider>
+        <especialidad>Agua</especialidad>
+        <equipo>
+            <pokemon nivel="18" tipo="Agua">Staryu</pokemon>
+            <pokemon nivel="21" tipo="Agua">Starmie</pokemon>
+        </equipo>
+        <medalla precio="1000">Cascada</medalla>
+    </gimnasio>
+    <gimnasio id="g03" ciudad="Carmín">
+        <lider>Lt. Surge</lider>
+        <especialidad>Eléctrico</especialidad>
+        <equipo>
+            <pokemon nivel="24" tipo="Eléctrico">Pikachu</pokemon>
+            <pokemon nivel="26" tipo="Eléctrico">Raichu</pokemon>
+        </equipo>
+        <medalla precio="500">Trueno</medalla>
+    </gimnasio>
+</liga>
+
